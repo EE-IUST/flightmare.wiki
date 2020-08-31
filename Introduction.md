@@ -4,9 +4,9 @@ Flightmare is an open-source simulator for quadrotors.
 It is composed of two main components: a configurable rendering engine built on Unity 
 and a flexible physics engine for dynamics simulation.
 In addition, it has OpenAI gym-style python wrapper for reinforcement learning tasks 
-and interfacing with stable baselines for solving these tasks with deep RL algorithms. 
-Flightmare provides ROS wrapper to interface with popular ROS packages, such as [rpg_quadrotor_control](https://github.com/uzh-rpg/rpg_quadrotor_control)
-for hard-ware-in-the-loop simulation, [rpg_mpc](https://github.com/uzh-rpg/rpg_mpc) for advanced quadrotor controller, and [high mpc](https://github.com/uzh-rpg/high_mpc) for learning-based mpc.
+and flexible interface with stable baselines for solving these tasks with deep RL algorithms. 
+Flightmare provides ROS wrapper to interface with popular ROS packages, such as [high_mpc](https://github.com/uzh-rpg/high_mpc) for learning-based mpc, [rpg_mpc](https://github.com/uzh-rpg/rpg_mpc) for advanced quadrotor controller, and [rpg_quadrotor_control](https://github.com/uzh-rpg/rpg_quadrotor_control)
+for hard-ware-in-the-loop simulation.
 
 ![flightmare](https://github.com/uzh-rpg/flightmare/blob/master/docs/flightmare.png)
 
