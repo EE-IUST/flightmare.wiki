@@ -27,6 +27,7 @@ We strongly recommend to set up ssh keys with github to simplify your workflow. 
 To install Gazebo checkout out their [documentation](http://gazebosim.org/tutorials/?tut=ros_wrapper_versions)
 
 Or in short
+* ROS Melodic and newer: use Gazebo version 9.x `sudo apt-get install gazebo9`
 * ROS Kinetic and newer: use Gazebo version 7.x `sudo apt-get install gazebo7`
 * ROS Indigo: use Gazebo version 2.x `sudo apt-get install gazebo2`
 
