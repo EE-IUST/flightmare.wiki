@@ -34,8 +34,8 @@ apt-get update && apt-get install -y --no-install-recommends \
     ```
 
 ### Run Testing
-    ```
-    ./test_lib
+    ```bash
+    test_lib
     ```
     
 
