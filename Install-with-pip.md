@@ -24,3 +24,9 @@ cd flightmare/flightlib
 pip install .
 ```
 
+### Add Environment Variable
+Add **FLIGHTMARE_PATH** environment variable to your `.bashrc` file:
+```
+echo "export FLIGHTMARE_PATH=~/catkin_ws/src/flightmare" >> ~/.bashrc
+source ~/.bashrc
+```
