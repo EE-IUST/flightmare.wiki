@@ -11,7 +11,7 @@ git config --global color.ui true
 
 Flightmare requires CMake and GCC compiler. You will also need system packages python3, OpenMPI, and OpenCV.
 
-#### Ubuntu
+##### Ubuntu
 ```bash
 apt-get update && apt-get install -y --no-install-recommends \
    build-essential \
