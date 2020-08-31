@@ -34,6 +34,30 @@ Or in short
 ##### ROS Dependencies
 Install system and ROS dependencies:
 ```
-sudo apt-get install libgoogle-glog-dev protobuf-compiler ros-$ROS_DISTRO-octomap-msgs ros-$ROS_DISTRO-octomap-ros ros-$ROS_DISTRO-joy
+sudo apt-get install libgoogle-glog-dev protobuf-compiler ros-$ROS_DISTRO-octomap-msgs ros-$ROS_DISTRO-octomap-ros ros-$ROS_DISTRO-joy python-vcstool
 ```
+
+Clone the repository
+```
+cd ~/catkin_ws/src
+git clone https://github.com/uzh-rpg/flightmare.git
+```
+
+Clone dependencies:
+```
+vcs-import < flightmare/flightros/dependencies.yaml
+```
+
+Build:
+```
+catkin build
+```
+
+Add sourcing of your catkin workspace and **FLIGHTMARE_PATH** environment variable to your `.bashrc` file:
+```
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+echo "export FLIGHTMARE_PATH=~/catkin_ws/src/flightmare" >> ~/.bashrc
+source ~/.bashrc
+```
+
 
