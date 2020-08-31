@@ -20,21 +20,23 @@ apt-get update && apt-get install -y --no-install-recommends \
    libopencv-dev 
 ```
 
-### Virtual environment
-From the general python package sanity perspective, it is a good idea to use virtual environments (virtualenvs) to make sure packages from different projects do not interfere with each other. You can install virtualenv (which is itself a pip package) via
-```bash
-pip install virtualenv
-```
-Virtualenvs are essentially folders that have copies of python executable and all python packages.
-To create a virtualenv called venv with python3, one runs 
-```bash
-virtualenv /path/to/venv --python=python3
-```
-To activate a virtualenv: 
-```
-. /path/to/venv/bin/activate
-```
-More thorough tutorial on virtualenvs and options can be found [here](https://virtualenv.pypa.io/en/stable/) 
-
 ### Installation
+- Clone the repo and cd into it:
+    ```bash 
+    git clone https://github.com/uzh-rpg/flightmare.git
+    cd flightmare
+    ```
+- Compile the flightlib
+    ```bash
+    cd flightlib/build
+    cmake -DCMAKE_BUILD_TYPE=Release ..
+    make -j10
+    ```
+
+### Run Testing
+    ```bash
+     ./test_lib
+    ```
+    
+
 
