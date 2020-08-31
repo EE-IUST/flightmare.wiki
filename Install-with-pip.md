@@ -10,3 +10,17 @@ conda create --name ENVNAME python3.6
 ```bash
 conda activate ENVNAME
 ```
+
+### Install Flightmare
+Clone the project to your desktop (or any other directory)
+```bash
+cd ~/Desktop
+git clone https://github.com/uzh-rpg/flightmare.git
+```
+
+### Pip install 
+```bash
+cd flightmare/flightlib
+pip install .
+```
+
