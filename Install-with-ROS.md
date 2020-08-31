@@ -1,5 +1,5 @@
 ### Get ROS
-This framework is based on the Robot Operating System ([ROS](http://www.ros.org/)) and you therefore first need to install it (Desktop-Full Install) by following the steps described in the [ROS Installation](http://wiki.ros.org/ROS/Installation).
+You can use this framework with the Robot Operating System ([ROS](http://www.ros.org/)) and you therefore first need to install it (Desktop-Full Install) by following the steps described in the [ROS Installation](http://wiki.ros.org/ROS/Installation).
 
 ### Get catkin tools
 Get catkin tools with the following commands:
