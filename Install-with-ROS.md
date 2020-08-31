@@ -4,7 +4,7 @@ This framework is based on the Robot Operating System ([ROS](http://www.ros.org/
 ### Get catkin tools
 Get catkin tools with the following commands:
 ```
-sudo apt-get install python-pip
+sudo apt-get install python-pip 
 sudo pip install catkin-tools
 ```
 
