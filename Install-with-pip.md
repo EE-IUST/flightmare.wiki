@@ -21,6 +21,7 @@ git clone https://github.com/uzh-rpg/flightmare.git
 ### Pip install 
 ```bash
 cd flightmare/flightlib
+# it first compile the flightlib and then install it as a python package.
 pip install .
 ```
 
@@ -31,3 +32,5 @@ Add **FLIGHTMARE_PATH** environment variable to your `.bashrc` file:
 echo "export FLIGHTMARE_PATH=~/Desktop/flightmare" >> ~/.bashrc
 source ~/.bashrc
 ```
+
+After installing flightlib, you can following the [Basic Usage with Python|Basic-Usage-with-Python] for some Reinforcement learning examples. 

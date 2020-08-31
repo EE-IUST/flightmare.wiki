@@ -5,8 +5,9 @@ Welcome to the flightmare wiki!
 * [[Prerequisites|Prerequisites]]
 
 ### Installation
-* [[Install with pip|Install-with-pip]]
-* [[Install with ROS|Install-with-ROS]]
+* [[Install with pip|Install-with-pip]] (Recommend for RL tasks)
+* [[Install with ROS|Install-with-ROS]] (Recommend for other tasks)
+* [[Install with Docker|Install-with-Docker]] (TODO)
 
 ### Usage
 * [[Basic Uasge with ROS|Basic-Usage-with-ROS]]
