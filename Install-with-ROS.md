@@ -1,3 +1,14 @@
+### Prerequisites
+If you did not do it already, please install the following packages.
+
+```bash
+apt-get update && apt-get install -y --no-install-recommends \
+   build-essential \
+   cmake \
+   libzmqpp-dev \
+   libopencv-dev 
+```
+
 ### Get ROS
 You can use this framework with the Robot Operating System ([ROS](http://www.ros.org/)) and you therefore first need to install it (Desktop-Full Install) by following the steps described in the [ROS Installation](http://wiki.ros.org/ROS/Installation).
 
@@ -21,7 +32,6 @@ Get catkin tools with the following commands:
 sudo apt-get install python-pip 
 sudo pip install catkin-tools
 ```
-
 
 ### Create a catkin workspace
 Create a catkin workspace with the following commands by replacing `<ROS VERSION>` with the actual version of ROS you installed:
