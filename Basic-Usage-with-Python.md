@@ -6,6 +6,7 @@ please follow the guide of [Install with pip](https://github.com/uzh-rpg/flightm
 ```bash
 conda activate ENVNAME
 cd /path/to/flightmare/flightrl
+pip install .
 ```
 
 ### Train neural network controller using PPO
