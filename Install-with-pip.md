@@ -4,7 +4,7 @@ Check [here](https://docs.anaconda.com/anaconda/install/linux) for Anaconda inst
 
 1. To create an environment with python3.6
 ```bash
-conda create --name ENVNAME python3.6
+conda create --name ENVNAME python=3.6
 ```
 2. Activate a named Conda environment
 ```bash
