@@ -30,6 +30,7 @@ source ~/.bashrc
 ```bash
 cd flightmare/flightlib
 # it first compile the flightlib and then install it as a python package.
+pip install scikit-build tensorflow==1.8
 pip install .
 ```
 
