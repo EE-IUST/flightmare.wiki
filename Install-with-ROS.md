@@ -26,6 +26,10 @@ Install system and ROS dependencies:
 sudo apt-get install libgoogle-glog-dev protobuf-compiler ros-$ROS_DISTRO-octomap-msgs ros-$ROS_DISTRO-octomap-ros ros-$ROS_DISTRO-joy python-vcstool
 ```
 
+Before continuing, make sure that your protobuf compiler version is 3.0.0.
+To check this out, type in a terminal ``protoc --version``.
+If This is not the case, then check out [this guide](https://github.com/linux-on-ibm-z/docs/wiki/Building-ProtoBuf-3.0.0) on how to do it.
+
 ### Get catkin tools
 Get catkin tools with the following commands:
 ```
