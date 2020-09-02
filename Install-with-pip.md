@@ -1,3 +1,14 @@
+### Prerequisites
+If you did not do it already, please install the following packages.
+
+```bash
+apt-get update && apt-get install -y --no-install-recommends \
+   build-essential \
+   cmake \
+   libzmqpp-dev \
+   libopencv-dev 
+```
+
 ### Python environment
 It is a good idea to use virtual environments (virtualenvs) or [Anaconda](https://www.anaconda.com/) to make sure packages from different projects do not interfere with each other. 
 Check [here](https://docs.anaconda.com/anaconda/install/linux) for Anaconda installation.
@@ -30,7 +41,8 @@ source ~/.bashrc
 ```bash
 cd flightmare/flightlib
 # it first compile the flightlib and then install it as a python package.
-pip install scikit-build tensorflow==1.8
+pip install scikit-build
+conda install tensorflow-gpu==1.8
 pip install .
 ```
 
