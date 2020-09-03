@@ -72,6 +72,6 @@ source ~/.bashrc
 ```
 
 ### Download Flightmare Unity Binary
-Download the Flightmare Unity Binary for rendering from the **Releases** and extract it into the */path/to/flightmare/flightrender*. 
+Download the Flightmare Unity Binary **RPG_Flightmare.tar.xz** for rendering from the [Releases](https://github.com/uzh-rpg/flightmare/releases) and extract it into the */path/to/flightmare/flightrender*. 
 
 Now, you can move to [[Basic Usage with ROS|Basic-Usage-with-ROS]] and run the example. 
