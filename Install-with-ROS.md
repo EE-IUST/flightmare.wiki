@@ -2,7 +2,7 @@
 If you did not do it already, please install the following packages.
 
 ```bash
-apt-get update && apt-get install -y --no-install-recommends \
+sudo apt-get update && apt-get install -y --no-install-recommends \
    build-essential \
    cmake \
    libzmqpp-dev \
@@ -21,7 +21,7 @@ Or in short
 * ROS Indigo: use Gazebo version 2.x `sudo apt-get install gazebo2`
 
 ### ROS Dependencies
-Install system and ROS dependencies:
+Install system and ROS dependencies (on **Ubuntu20.04**, replace `python-vcstool` with `python3-vcstool` ):
 ```
 sudo apt-get install libgoogle-glog-dev protobuf-compiler ros-$ROS_DISTRO-octomap-msgs ros-$ROS_DISTRO-octomap-ros ros-$ROS_DISTRO-joy python-vcstool
 ```

@@ -2,7 +2,7 @@
 If you did not do it already, please install the following packages.
 
 ```bash
-apt-get update && apt-get install -y --no-install-recommends \
+sudo apt-get update && apt-get install -y --no-install-recommends \
    build-essential \
    cmake \
    libzmqpp-dev \
@@ -37,15 +37,20 @@ echo "export FLIGHTMARE_PATH=~/Desktop/flightmare" >> ~/.bashrc
 source ~/.bashrc
 ```
 
-### Pip install 
+### Install dependencies
+
+```bash
+conda activate ENVNAME
+cd flightmare/
+pip install -r requirements.txt
+```
+
+### Install flighmare (flightlib) 
 ```bash
 cd flightmare/flightlib
 # it first compile the flightlib and then install it as a python package.
-pip install scikit-build
-conda install tensorflow-gpu==1.8
 pip install .
 ```
 
 
-
-After installing flightlib, you can following the [Basic Usage with Python|Basic-Usage-with-Python] for some Reinforcement learning examples. 
+After installing flightlib, you can following the [[Basic Usage with Python|Basic-Usage-with-Python]] for some Reinforcement learning examples. 
