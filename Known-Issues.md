@@ -6,7 +6,7 @@
 
 The current version of OpenCV is 4.2. In the `flightmare/flightlib/src/bridges/unity_bridge.cpp` file, line 237 the call to `cvtColor` gives a compile-time error because `CV_RGB2BGR` is not defined in OpenCV 4.2. 
 
-**Soluation**: According to https://docs.opencv.org/4.2.0/d8/d01/group__imgproc__color__conversions.html it needs to be `cv::COLOR_RGB2BGR`. 
+**Solution**: According to https://docs.opencv.org/4.2.0/d8/d01/group__imgproc__color__conversions.html it needs to be `cv::COLOR_RGB2BGR`. 
 
 ### Issue 3: Python Syntax Error in *rotors_simulator*
 
