@@ -10,5 +10,5 @@ Welcome to the flightmare wiki!
 * [[Install with Docker|Install-with-Docker]] (TODO)
 
 ### Usage
-* [[Basic Uasge with ROS|Basic-Usage-with-ROS]]
-* [[Basic Uasge with Python|Basic-Usage-with-Python]]
+* [[Basic Usage with ROS|Basic-Usage-with-ROS]]
+* [[Basic Usage with Python|Basic-Usage-with-Python]]
