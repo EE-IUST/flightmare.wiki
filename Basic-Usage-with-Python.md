@@ -22,7 +22,7 @@ python3 run_drone_control.py --train 0
 ```
 
 ### With Unity Rendering
-To use unity rendering, you need first download the binary from  **Releases** and extract it into the **flightrender** folder. To enable unity for visualization, double click the extracted exectuable file **RPG_Flightmare.x84-64** and then test a pre-trained controller
+To use unity rendering, you need first download the binary from  **Releases** and extract it into the **flightrender** folder. To enable unity for visualization, double click the extracted executable file **RPG_Flightmare.x84-64** and then test a pre-trained controller
 
 ```bash
 cd examples
