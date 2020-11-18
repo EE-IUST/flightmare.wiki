@@ -42,7 +42,7 @@ source ~/.bashrc
 ```bash
 conda activate ENVNAME
 cd flightmare/
-pip install -r requirements.txt
+pip install -r tensorflow scikit-build
 ```
 
 ### Install flighmare (flightlib) 
