@@ -43,10 +43,10 @@ source ~/.bashrc
 conda activate ENVNAME
 cd flightmare/
 # install tensorflow GPU (for non-gpu user, use pip install -r tensorflow)
-pip install -r tensorflow-gpu
+pip install tensorflow-gpu
  
 # install scikit
-pip install -r scikit-build
+pip install scikit-build
 ```
 
 ### Install flighmare (flightlib) 
