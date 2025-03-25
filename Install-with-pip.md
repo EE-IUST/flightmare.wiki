@@ -9,7 +9,11 @@ sudo apt-get update && apt-get install -y --no-install-recommends \
    libopencv-dev 
 ```
 
-### Python environment
+### Python3.6
+If you are using ubuntu 20.04 (and you are **not** using conda), after installing python 3.6 you can acceess that through pip3 and python3 commands.
+If you are using ubuntu 20.04 (and you are using conda), after installing python 3.6 you can acceess that through pip3.6 and python3.6 commands.
+
+In case you want to use virtual environments:
 It is a good idea to use virtual environments (virtualenvs) or [Anaconda](https://www.anaconda.com/) to make sure packages from different projects do not interfere with each other. 
 Check [here](https://docs.anaconda.com/anaconda/install/linux) for Anaconda installation.
 
@@ -47,6 +51,10 @@ pip install tensorflow-gpu==1.14
  
 # install scikit
 pip install scikit-build
+
+#install opencv-python
+pip install opencv-python==4.6.*
+pip install opencv-python-headless==4.6.*
 ```
 
 ### Install flighmare (flightlib) 
