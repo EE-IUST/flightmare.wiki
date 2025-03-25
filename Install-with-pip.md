@@ -30,7 +30,7 @@ conda activate ENVNAME
 Clone the project to your desktop (or any other directory)
 ```bash
 cd ~/Desktop
-git clone https://github.com/uzh-rpg/flightmare.git
+git clone https://github.com/EE-IUST/flightmare.git
 ```
 
 ### Add Environment Variable
