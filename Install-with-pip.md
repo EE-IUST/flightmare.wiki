@@ -10,8 +10,7 @@ sudo apt-get update && apt-get install -y --no-install-recommends \
 ```
 
 ### Python3.6
-If you are using ubuntu 20.04 (and you are **not** using conda), after installing python 3.6 you can acceess that through pip3 and python3 commands.
-If you are using ubuntu 20.04 (and you are using conda), after installing python 3.6 you can acceess that through pip3.6 and python3.6 commands.
+If you are using ubuntu 20.04 ( and you do **not want to use conda** ), after installing python 3.6 you can acceess that through pip3.6 and python3.6 commands.
 
 In case you want to use virtual environments:
 It is a good idea to use virtual environments (virtualenvs) or [Anaconda](https://www.anaconda.com/) to make sure packages from different projects do not interfere with each other. 
