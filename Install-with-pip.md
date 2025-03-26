@@ -27,9 +27,9 @@ conda activate ENVNAME
 ```
 
 ### Install Flightmare
-Clone the project to your desktop (or any other directory)
+Clone the project to your home (or any other <my_dir> directory)
 ```bash
-cd ~/Desktop
+cd ~/<my_dir>
 git clone https://github.com/EE-IUST/flightmare.git
 ```
 
@@ -37,7 +37,7 @@ git clone https://github.com/EE-IUST/flightmare.git
 
 Add **FLIGHTMARE_PATH** environment variable to your `.bashrc` file:
 ```
-echo "export FLIGHTMARE_PATH=~/Desktop/flightmare" >> ~/.bashrc
+echo "export FLIGHTMARE_PATH=~/<my_dir>/flightmare" >> ~/.bashrc
 source ~/.bashrc
 ```
 
