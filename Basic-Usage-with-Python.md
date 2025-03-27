@@ -5,8 +5,8 @@ please follow the guide of [Install with pip](https://github.com/uzh-rpg/flightm
 ### Install the Flightmare RL baselines [flightrl](https://github.com/uzh-rpg/flightmare/tree/master/flightrl)
 ```bash
 conda activate ENVNAME
-cd /path/to/flightmare/flightrl
-pip install .
+cd /<my_dir>/flightmare/flightrl
+pip install -e .
 ```
 
 ### Train neural network controller using PPO
