@@ -10,7 +10,12 @@ sudo apt-get update && apt-get install -y --no-install-recommends \
 ```
 
 ### Python3.6
-If you are using ubuntu 20.04 ( and you do **not want to use conda** ), after installing python 3.6 you can acceess that through pip3.6 and python3.6 commands.
+In case you do not want to use virtual environments:
+
+1. To install python 3.6.15 it is recommended to use the following geeks for geeks instructions, third installing method, to Install Python on Ubuntu using the Source Link: [here](https://www.geeksforgeeks.org/how-to-install-python-in-ubuntu)
+
+
+2. After installing python 3.6 you can access that through pip3.6 and python3.6 commands. **So afterwards, instead of pip and python, you should use pip3.6 to install packages and python3.6 to run python codes. **
 
 In case you want to use virtual environments:
 It is a good idea to use virtual environments (virtualenvs) or [Anaconda](https://www.anaconda.com/) to make sure packages from different projects do not interfere with each other. 
