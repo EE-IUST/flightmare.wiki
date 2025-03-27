@@ -5,6 +5,10 @@ please follow the guide of [Install with pip](https://github.com/uzh-rpg/flightm
 ### Install the Flightmare RL baselines [flightrl](https://github.com/uzh-rpg/flightmare/tree/master/flightrl)
 ```bash
 conda activate ENVNAME
+
+pip uninstall ruamel.yaml
+pip install ruamel.yaml==0.16.13
+
 cd /<my_dir>/flightmare/flightrl
 pip install -e .
 ```
