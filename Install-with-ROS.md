@@ -51,7 +51,7 @@ catkin config --init --mkdirs --extend /opt/ros/$ROS_DISTRO --merge-devel --cmak
 Clone the repository
 ```
 cd ~/catkin_ws/src
-git clone https://github.com/uzh-rpg/flightmare.git
+git clone https://github.com/EE-IUST/flightmare.git
 ```
 
 Clone dependencies:
@@ -61,7 +61,7 @@ vcs-import < flightmare/flightros/dependencies.yaml
 
 Build:
 ```
-catkin build
+catkin build -DPYTHON_EXECUTABLE=/usr/bin/python3
 ```
 
 Add sourcing of your catkin workspace and **FLIGHTMARE_PATH** environment variable to your `.bashrc` file:
